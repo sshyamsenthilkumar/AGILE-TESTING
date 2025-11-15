@@ -1,0 +1,43 @@
+                              AGILE TESTING 
+
+  
+         1 EXPLAIN ABOUT SCRUM ?
+                 * Scrum is an Agile framework used to develop, deliver, and maintain complex products.
+                 * It focuses on iterative development, teamwork, transparency, and continuous improvement.
+                 * Scrum breaks the work into small, manageable time-boxed cycles called Sprints (typically 1–4 weeks).
+                 * At the end of every Sprint, a working product increment is delivered.
+
+         2 EXPLAIN ABOUT KANBAN ?
+                * Kanban is an agile methodology that visually manages workflow, limits work-in-progress, and improves efficiency. 
+                * It works within the broader Agile philosophy by using a visual board to track tasks as cards moving through project stages (columns)
+                * Flexible, with core principles focused on flow.
+                * Allows for changes at any time.
+
+         3 In which situation Agile Testing is useful? Why?
+               Agile Testing is useful when requirements are frequently changing and the team needs fast delivery with continuous feedback.
+               Here is a clear explanation of situations where Agile Testing is most beneficial and why.
+          
+               why?
+                 Reduces documentation:
+                       It requires less documentation to execute agile testing.   
+                
+                 Higher efficiency: 
+                       In agile software testing the work is divided into small parts thus developer can focus more easily and complete one part first and then move on to the next part. 
+                This approach helps to identify minor inconsistencies and higher efficiency.
+        
+                 Improve product quality:
+                       In agile testing, regular feedback is obtained from the user and other stakeholders, which helps to enhance the software product quality.
+
+        4 Explain about TDD.
+                 Test-Driven Development (TDD):
+                       In TDD, tests are written before writing the actual code. This approach involves three steps
+                 writing a unit test, coding to pass the test, and then refactoring the code. It verify that the code is always tested and improved in small, manageable steps.
+
+
+                        * Complex logic-based systems
+
+                        * Applications with frequent changes
+
+                        * Codebases requiring high reliability
+
+                        * Test automation environments
